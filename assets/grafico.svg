@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+<rect width="920" height="440" fill="#241a3d"/>
+<text x="40" y="46" font-family="Georgia,serif" font-size="24" fill="#e9e2ff">ARA 946 — robustez da marca de brinquedo</text>
+<text x="40" y="70" font-family="monospace" font-size="13" fill="#b7a8e0">simulação rotulada · acordo de bits por cenário (1,00 = todos os bits)</text>
+<line x1="60" y1="350" x2="880" y2="350" stroke="#8f7fd4" stroke-width="2"/>
+<rect x="90" y="90.0" width="84" height="260.0" fill="#57d9a3"/>
+<text x="132" y="80.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#e9e2ff">1.00</text>
+<text x="132" y="374" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#e9e2ff">texto marcado</text>
+<text x="132" y="394" text-anchor="middle" font-family="monospace" font-size="12" fill="#57d9a3">detecta</text>
+<rect x="250" y="350.0" width="84" height="3.0" fill="#e05d5d"/>
+<text x="292" y="337.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#e9e2ff">0.00</text>
+<text x="292" y="374" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#e9e2ff">texto sem invisiveis</text>
+<text x="292" y="394" text-anchor="middle" font-family="monospace" font-size="12" fill="#e05d5d">não detecta</text>
+<rect x="410" y="90.0" width="84" height="260.0" fill="#57d9a3"/>
+<text x="452" y="80.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#e9e2ff">1.00</text>
+<text x="452" y="374" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#e9e2ff">imagem LSB</text>
+<text x="452" y="394" text-anchor="middle" font-family="monospace" font-size="12" fill="#57d9a3">detecta</text>
+<rect x="570" y="95.0" width="84" height="255.0" fill="#e05d5d"/>
+<text x="612" y="85.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#e9e2ff">0.98</text>
+<text x="612" y="374" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#e9e2ff">imagem com ruido 2%</text>
+<text x="612" y="394" text-anchor="middle" font-family="monospace" font-size="12" fill="#e05d5d">não detecta</text>
+<rect x="730" y="90.0" width="84" height="260.0" fill="#57d9a3"/>
+<text x="772" y="80.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#e9e2ff">1.00</text>
+<text x="772" y="374" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#e9e2ff">imagem cortada 25%</text>
+<text x="772" y="394" text-anchor="middle" font-family="monospace" font-size="12" fill="#57d9a3">detecta</text>
+<text x="40" y="424" font-family="monospace" font-size="12" fill="#b7a8e0">verde = quadro lido · vermelho = quadro perdido (limpeza/ruído vencem o brinquedo)</text>
+</svg>
